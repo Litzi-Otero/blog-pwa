@@ -1,0 +1,175 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: #1A1A1A; /* Fondo oscuro */
+  color: #E0E0E0; /* Color de texto claro para contraste */
+  text-align: center;
+}
+
+h1 {
+  color: #AD46FF; /* Color de texto púrpura */
+  background: #FEE685; /* Fondo amarillo claro */
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin: 0 0 20px;
+  font-size: 2.5em;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); /* Sombra más oscura para modo oscuro */
+}
+
+h2 {
+  text-align: center;
+  color: #E0E0E0; /* Color claro para contraste */
+  margin-bottom: 20px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  background: #AD46FF; /* Púrpura para consistencia */
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #8E2ECC; /* Tono más oscuro de púrpura */
+}
+
+.add-comment-button {
+  background: #28a745; /* Verde para botones de comentarios */
+  padding: 8px 16px;
+  font-size: 0.9em;
+}
+
+.add-comment-button:hover {
+  background: #218838; /* Verde más oscuro */
+}
+
+.post-list {
+  margin: 20px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.post {
+  background: #2C2C2C; /* Fondo gris oscuro para posts */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra más oscura */
+  padding: 20px;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.2s;
+}
+
+.post:hover {
+  transform: translateY(-5px);
+}
+
+.post h3 {
+  margin: 0 0 10px;
+  color: #E0E0E0; /* Color claro para contraste */
+}
+
+.post p {
+  margin: 0 0 10px;
+  color: #B0B0B0; /* Gris claro para texto secundario */
+}
+
+.post img {
+  max-width: 100%;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.post small {
+  color: #888; /* Gris para fechas */
+  font-size: 0.9em;
+}
+
+.comments-section {
+  margin-top: 20px;
+  border-top: 1px solid #444; /* Línea más oscura para modo oscuro */
+  padding-top: 10px;
+}
+
+.comment {
+  border-bottom: 1px solid #444; /* Línea más oscura */
+  padding: 10px 0;
+}
+
+.comment p {
+  margin: 0 0 5px;
+  color: #B0B0B0; /* Gris claro para texto */
+}
+
+.comment img {
+  max-width: 100px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.comment small {
+  color: #777; /* Gris más oscuro para fechas */
+  font-size: 0.8em;
+}
+
+.comment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.comment-form textarea {
+  padding: 8px;
+  border: 1px solid #444; /* Borde oscuro */
+  border-radius: 5px;
+  resize: vertical;
+  min-height: 60px;
+  background: #333; /* Fondo oscuro para textarea */
+  color: #E0E0E0; /* Texto claro */
+}
+
+.comment-form input[type="file"] {
+  padding: 5px;
+  color: #E0E0E0; /* Texto claro */
+}
+
+.comment-form video {
+  max-width: 100%;
+  margin-top: 10px;
+}
+
+.post-form {
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+}
+
+.post-form input,
+.post-form textarea {
+  padding: 10px;
+  border: 1px solid #444; /* Borde oscuro */
+  border-radius: 5px;
+  background: #333; /* Fondo oscuro */
+  color: #E0E0E0; /* Texto claro */
+}
+
+.post-form input::placeholder,
+.post-form textarea::placeholder,
+.comment-form textarea::placeholder {
+  color: #888; /* Color de placeholder más oscuro */
+}
+
+video {
+  margin-top: 20px;
+  border: 1px solid #444; /* Borde oscuro */
+  max-width: 100%;
+}
